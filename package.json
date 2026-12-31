@@ -1,7 +1,0 @@
-{
-  "name": "flex-admin-panel",
-  "version": "3.0.0",
-  "private": true,
-  "description": "Flex Web2APK Admin Panel + API — Developer Professor AbheeBhai",
-  "dependencies": { "@neondatabase/serverless": "^0.10.4" }
-}
